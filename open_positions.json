@@ -1,3 +1,36 @@
 {
-  "positions": []
+  "positions": [
+    {
+      "ticker": "QS",
+      "trade_id": "QS:2026-11-30",
+      "signal_date": "2026-11-30",
+      "entry_policy": "next_regular_open",
+      "status": "PENDING_ENTRY",
+      "entry_reference_price": 3.06,
+      "exit_pcts": {
+        "tp1": 10.000000000000009,
+        "tp2": 11.00000000000001,
+        "tp3": 19.999999999999996,
+        "stop": -7.000000000000018
+      },
+      "entry_date": "2026-11-30",
+      "entry_price": 3.06,
+      "T1": 3.3660000000000005,
+      "T2": 3.3966000000000003,
+      "T3": 3.6719999999999997,
+      "STOP": 2.8457999999999997,
+      "MAE_pct": 0.0,
+      "MAE_date": null,
+      "MFE_pct": 0.0,
+      "MFE_date": null,
+      "filter_score": null,
+      "z_ncp": null,
+      "coi_pct": null,
+      "poi_pct": null,
+      "dp_blocks_10d": null,
+      "dp_cumul_10d_M": null,
+      "parameters_version": "2.0.0",
+      "added_at": "2026-11-30T21:54:14.748279Z"
+    }
+  ]
 }
