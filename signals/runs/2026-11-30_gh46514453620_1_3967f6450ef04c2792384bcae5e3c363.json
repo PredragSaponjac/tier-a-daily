@@ -1,0 +1,484 @@
+{
+  "scan_date": "2026-11-30",
+  "run_at": "2026-11-30T21:54:07.792281Z",
+  "run_id": "gh46514453620_1_3967f6450ef04c2792384bcae5e3c363",
+  "parameters_version": "2.0.0",
+  "parameters_sha256": "6603192aabb7dc539d0cd18b941cdaf104cbbf593f5cdb3b40b78a0ff5d99cfe",
+  "parameters_snapshot": {
+    "version": "2.0.0",
+    "last_updated": "2026-10-04",
+    "regime_note": "Prospective v2 from 2026-10-05: nine-session screen with session-consistent sigma, required unknown-data blocks, next regular-session open paper entries, completed-session daily barrier outcomes. Historical v1 evidence is descriptive and is not relabeled as v2 performance.",
+    "entry": {
+      "min_filter_score": 3,
+      "min_filter_score_comment": "UW PRIORITY threshold. With require_strong_leg ON, this is a priority (UW>=3 picked first), NOT a hard gate \u2014 best tradeable candidate fires even at UW<3.",
+      "execution_model": "next_regular_open"
+    },
+    "selection": {
+      "require_strong_leg": true,
+      "strong_skew_max": -7.0,
+      "strong_vol_cushion_min": 3.0,
+      "skew_noise_std_max": 20.0,
+      "take_all_qualified": true,
+      "max_concurrent": 6,
+      "take_all_comment": "Preserved take-all policy: admit eligible names in rank order up to six reserved/open slots. Ranking and diversification benefit are unproven. Paper allocation is 1/6 per slot; pending entries reserve capacity.",
+      "skew_noise_comment": "DATA-QUALITY gate (earned by SMMT 6/9). If structural skew std-dev over the last 6 trading days > this, the options chain is too noisy/thin to trust \u2014 NO TRADE regardless of legs. Validated: all 8 real trades had skew_std <=12; SMMT-noise = 30.",
+      "comment": "At least one structural/volatility leg required; unknown required data prevents admission."
+    },
+    "exits": {
+      "tp1_pct": 10.0,
+      "tp2_pct": 11.0,
+      "tp3_pct": 20.0,
+      "stop_pct": -7.0,
+      "time_stop_days": null,
+      "scale_at_tp1_pct": 100,
+      "scale_at_tp2_pct": 0,
+      "scale_at_tp3_pct": 0,
+      "bot_auto_close_at": "tp1",
+      "bot_auto_close_at_comment": "Entire paper position resolves at TP1 or stop, without timeout; target gaps book target, stop gaps book opening price; ambiguous daily dual touches book stop. T2/T3 are separate hypothetical shadows.",
+      "execution_model": "completed_regular_session_daily_conservative"
+    },
+    "vetoes": {
+      "earnings_within_days": 14,
+      "min_total_oi": 500,
+      "unknown_policy": "block",
+      "earnings_buffer_basis": "calendar_days"
+    },
+    "filter_thresholds": {
+      "ncp_z_threshold": -0.5,
+      "coi_pct_threshold": -5.0,
+      "poi_pct_threshold": 0.0,
+      "dp_blocks_threshold": 30
+    },
+    "uw_pulls": {
+      "options_volume_days_back": 20,
+      "options_volume_days_back_comment": "Only need ~15 days for z-score + OI evolution. 20 = small buffer. Override via CLI --vol-days for backtests on older dates.",
+      "darkpool_days_back": 10,
+      "darkpool_days_back_comment": "10 trading days before entry day, used for cumulative block count + slope."
+    },
+    "change_log": [
+      {
+        "date": "2026-05-27",
+        "change": "initial parameters",
+        "rationale": "research_uw_picker_v1 baseline, no prospective data yet"
+      },
+      {
+        "date": "2026-06-01",
+        "change": "min_filter_score 1 -> 3 (exceptional-only)",
+        "rationale": "1 was a test/loose setting left in by mistake; it alerted INTU on only 1/4 UW conditions (flow contradicting the thesis) and broadcast it to X with the full Bonferroni claim. 3 requires >=3 of 4 UW conditions to confirm, matching the research edge. Only exceptional, flow-confirmed setups now fire."
+      },
+      {
+        "date": "2026-09-02",
+        "change": "take_all_qualified true, max_concurrent 6 (version 1.1.0)",
+        "rationale": "The one-per-day pick has no measured skill (tiebreaker spearman +0.035; skipped > picked on 8/17 and again on 9/02 clean: PICKED R +0.023 vs SKIPPED +0.518, p=0.908; no entry metric separates winners from losers on 14 live or 43 historical). The edge is the screen, not the choosing, so discarding ~60% of qualified names was throwing away return. Take-all at equal weight looked better on the same small cohort (the '~16x Sharpe-ish' figure once quoted here is WITHDRAWN 2026-10-04: a ratio of small-sample estimates with a near-zero denominator, not a portfolio Sharpe). Gates, exits, thresholds unchanged. Cap 6 covers 94% of days (median 2 open). Position size = 1/6 of book. Also triples the learning sample."
+      },
+      {
+        "date": "2026-10-04",
+        "change": "v2 execution/data/inference contract",
+        "rationale": "Independent audit remediation, authorized by user. Separate prospective cohort; no profitability or ranking-skill claim."
+      }
+    ],
+    "screen": {
+      "lookback_sessions": 9,
+      "sigma_time_basis": "trading_sessions",
+      "version": "nine-session-v2",
+      "legacy_column_alias": "skew_change_5d stores the named version's interval change; read window_sessions and screen_version."
+    }
+  },
+  "candidate_inputs": [
+    {
+      "ticker": "QS",
+      "scan_date": "2026-11-30",
+      "screen_version": "nine-session-v2",
+      "window_sessions": 9,
+      "sigma_time_basis": "trading_sessions",
+      "quote_asof": null,
+      "observed_at": "2026-11-30T21:41:59.280686+00:00",
+      "quote_source": "Yahoo cached last price; executable entry is next session open",
+      "spot_close": 3.06,
+      "spot_return_pct": -10.79,
+      "skew_change_5d": -33.59,
+      "near_skew": -14.06,
+      "skew": -37.5,
+      "atm_iv": 62.89,
+      "near_dte": 4,
+      "put_wall_strike": 3.0,
+      "put_wall_oi_change": -5283,
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "dte_earnings": 72,
+      "sector_iv_rank": 78.4,
+      "iv_hv_ratio": 0.58,
+      "filter": {
+        "score": null,
+        "conditions": {},
+        "raw": {},
+        "error": "no options-volume data"
+      },
+      "vetoes": {
+        "pass": true,
+        "status": "pass",
+        "reasons": [],
+        "details": {
+          "earnings": {
+            "pass": true,
+            "status": "pass",
+            "reason": "Earnings in 71 calendar days (buffer 14)",
+            "next_earnings": "2027-02-10"
+          },
+          "liquidity": {
+            "pass": true,
+            "status": "pass",
+            "reason": "Options OI 25519 (minimum 500)",
+            "total_oi": 25519
+          }
+        },
+        "expected_entry_session": "2026-12-01"
+      },
+      "legs": {
+        "cushion_pct": 2.0000000000000018,
+        "daily_move_pct": 3.96169761792505,
+        "vol_cushion": 0.5048340870213884,
+        "strong_skew": true,
+        "strong_cushion": false,
+        "tradeable": true,
+        "reason": "strong leg: skew -38"
+      },
+      "noise": {
+        "skew_std": 19.33980006790832,
+        "skew_range": 60.16,
+        "noisy": false,
+        "status": "pass",
+        "reason": "chain ok (skew std 19)"
+      },
+      "edge": {
+        "sector_iv_rank": 78.4,
+        "skew_slope": -7.92,
+        "iv_hv_ratio": 0.58,
+        "combo_pass": true,
+        "ivr_pass": false,
+        "atr_pct": 10.2,
+        "stop_atr": 0.69,
+        "tight_stop": true,
+        "atr2x_stop_pct": 20.4
+      }
+    },
+    {
+      "ticker": "VOD",
+      "scan_date": "2026-11-30",
+      "screen_version": "nine-session-v2",
+      "window_sessions": 9,
+      "sigma_time_basis": "trading_sessions",
+      "quote_asof": null,
+      "observed_at": "2026-11-30T21:47:53.636346+00:00",
+      "quote_source": "Yahoo cached last price; executable entry is next session open",
+      "spot_close": 13.58,
+      "spot_return_pct": -11.3,
+      "skew_change_5d": -98.34,
+      "near_skew": -202.73,
+      "skew": -99.8,
+      "atm_iv": 86.91,
+      "near_dte": 4,
+      "put_wall_strike": 15.0,
+      "put_wall_oi_change": -111,
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "dte_earnings": null,
+      "sector_iv_rank": 82.4,
+      "iv_hv_ratio": 3.24,
+      "filter": {
+        "score": null,
+        "conditions": {},
+        "raw": {},
+        "error": "no options-volume data"
+      },
+      "vetoes": {
+        "pass": true,
+        "status": "pass",
+        "reasons": [],
+        "details": {
+          "earnings": {
+            "pass": true,
+            "status": "pass",
+            "reason": "Earnings in 168 calendar days (buffer 14)",
+            "next_earnings": "2027-05-18"
+          },
+          "liquidity": {
+            "pass": true,
+            "status": "pass",
+            "reason": "Options OI 2341 (minimum 500)",
+            "total_oi": 2341
+          }
+        },
+        "expected_entry_session": "2026-12-01"
+      },
+      "legs": {
+        "cushion_pct": -9.466666666666669,
+        "daily_move_pct": 5.474815391538656,
+        "vol_cushion": -1.7291298408522469,
+        "strong_skew": true,
+        "strong_cushion": false,
+        "tradeable": false,
+        "reason": "spot -9% BELOW put wall (no floor) \u2014 NO TRADE"
+      },
+      "noise": {
+        "skew_std": 41.54083680214232,
+        "skew_range": 134.76,
+        "noisy": true,
+        "status": "fail",
+        "reason": "NOISY chain: skew std 42 > 20 (range 135) \u2014 signal unreliable, NO TRADE"
+      },
+      "edge": {
+        "sector_iv_rank": 82.4,
+        "skew_slope": -13.49,
+        "iv_hv_ratio": 3.24,
+        "combo_pass": true,
+        "ivr_pass": true,
+        "atr_pct": 2.33,
+        "stop_atr": 3.0,
+        "tight_stop": false,
+        "atr2x_stop_pct": 4.7
+      }
+    }
+  ],
+  "execution_model": "next_regular_open_completed_daily_conservative_v2",
+  "data_generation": {
+    "name": "skewdb-20261130T215315Z-46514453620_1.db",
+    "sha256": "5f098fc618ddc1fc0a230a4ebc848c8907eb035ce51220dc503c4e40ccde6986",
+    "bytes": 306343936
+  },
+  "min_filter_score_used": 3,
+  "picked_ticker": "QS",
+  "taken_tickers": [
+    "QS"
+  ],
+  "notes": "",
+  "context": {
+    "portfolio_before": [],
+    "reserved_tickers": [],
+    "max_concurrent": 6,
+    "cap_skipped": [],
+    "admission_policy": {
+      "version": "2.1",
+      "noisy_chain_blocks": false,
+      "unmeasured_chain_blocks": true,
+      "unscheduled_earnings": "passes when the scanner estimate is >= 30 days"
+    }
+  },
+  "candidates": [
+    {
+      "ticker": "QS",
+      "spot_close": 3.06,
+      "spot_return_pct": -10.79,
+      "skew_change_5d": -33.59,
+      "near_skew": -14.06,
+      "near_dte": 4,
+      "put_wall_strike": 3.0,
+      "put_wall_oi_change": -5283,
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "dte_earnings": 72,
+      "filter_score": null,
+      "filter_raw": {},
+      "filter_conditions_pass": {},
+      "veto_pass": true,
+      "veto_reasons": [],
+      "veto_details": {
+        "earnings_next": "2027-02-10",
+        "earnings_basis": null,
+        "earnings_estimated_days": null,
+        "liquidity_oi": 25519
+      },
+      "edge": {
+        "sector_iv_rank": 78.4,
+        "skew_slope": -7.92,
+        "iv_hv_ratio": 0.58,
+        "combo_pass": true,
+        "ivr_pass": false,
+        "atr_pct": 10.2,
+        "stop_atr": 0.69,
+        "tight_stop": true,
+        "atr2x_stop_pct": 20.4
+      },
+      "structural_skew": -37.5,
+      "atm_iv": 62.89,
+      "legs": {
+        "cushion_pct": 2.0000000000000018,
+        "daily_move_pct": 3.96169761792505,
+        "vol_cushion": 0.5048340870213884,
+        "strong_skew": true,
+        "strong_cushion": false,
+        "tradeable": true,
+        "reason": "strong leg: skew -38"
+      },
+      "noise": {
+        "skew_std": 19.33980006790832,
+        "skew_range": 60.16,
+        "noisy": false,
+        "status": "pass",
+        "reason": "chain ok (skew std 19)"
+      },
+      "quote_source": "Yahoo cached last price; executable entry is next session open",
+      "quote_asof": null,
+      "observed_at": "2026-11-30T21:41:59.280686+00:00",
+      "screen_version": "nine-session-v2",
+      "window_sessions": 9
+    },
+    {
+      "ticker": "VOD",
+      "spot_close": 13.58,
+      "spot_return_pct": -11.3,
+      "skew_change_5d": -98.34,
+      "near_skew": -202.73,
+      "near_dte": 4,
+      "put_wall_strike": 15.0,
+      "put_wall_oi_change": -111,
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "dte_earnings": null,
+      "filter_score": null,
+      "filter_raw": {},
+      "filter_conditions_pass": {},
+      "veto_pass": true,
+      "veto_reasons": [],
+      "veto_details": {
+        "earnings_next": "2027-05-18",
+        "earnings_basis": null,
+        "earnings_estimated_days": null,
+        "liquidity_oi": 2341
+      },
+      "edge": {
+        "sector_iv_rank": 82.4,
+        "skew_slope": -13.49,
+        "iv_hv_ratio": 3.24,
+        "combo_pass": true,
+        "ivr_pass": true,
+        "atr_pct": 2.33,
+        "stop_atr": 3.0,
+        "tight_stop": false,
+        "atr2x_stop_pct": 4.7
+      },
+      "structural_skew": -99.8,
+      "atm_iv": 86.91,
+      "legs": {
+        "cushion_pct": -9.466666666666669,
+        "daily_move_pct": 5.474815391538656,
+        "vol_cushion": -1.7291298408522469,
+        "strong_skew": true,
+        "strong_cushion": false,
+        "tradeable": false,
+        "reason": "spot -9% BELOW put wall (no floor) \u2014 NO TRADE"
+      },
+      "noise": {
+        "skew_std": 41.54083680214232,
+        "skew_range": 134.76,
+        "noisy": true,
+        "status": "fail",
+        "reason": "NOISY chain: skew std 42 > 20 (range 135) \u2014 signal unreliable, NO TRADE"
+      },
+      "quote_source": "Yahoo cached last price; executable entry is next session open",
+      "quote_asof": null,
+      "observed_at": "2026-11-30T21:47:53.636346+00:00",
+      "screen_version": "nine-session-v2",
+      "window_sessions": 9
+    }
+  ],
+  "delivery": {
+    "telegram": "pending",
+    "positions": "pending",
+    "x": "pending",
+    "sheet": "pending",
+    "complete": false
+  },
+  "outbox": {
+    "telegram": "\ud83c\udfaf NEW Tier A Signal \u2014 $QS\nQUALIFYING LEGS \u2014 at least ONE must pass (this is what makes it tradeable):\n  \u2705 structural skew -37.5   (bar: \u2264 -7)\n  \u274c vol-adj cushion 0.5x   (bar: \u2265 3.0x)\nHARD DISQUALIFIER \u2014 must be clear:\n  \u2705 spot above put wall   (+2.0% vs wall)\nALSO MEASURED \u2014 noted, not a gate:\n  \u2705 chain noise std 19.3   (above 20 = jumpy option quotes)\n\u2192 TRADEABLE: YES\n\n\nSKEW SETUP \u2014 THE SIGNAL (Tier A gates passed):\n\u2022 Reference spot $3.06 (-10.8% / 9 sessions)\n\u2022 Skew change / 9 sessions: -33.6 (Tier A bar \u2264 \u22127)\n\u2022 near_skew: -14.1 (Tier A bar \u2264 \u22127)\n\u2022 near_dte: 4\n\u2022 Put wall: $3.0 (spot +2.0% above)\n\u2022 Sector: Consumer Cyclical\n\u2022 Next earnings: 2027-02-10\n\nPAPER ENTRY: next regular-session open; price pending.\n\ud83c\udfaf Target: +10% from that open. Stop: -7% (gaps may lose more).\nCompleted daily bars; a bar touching both barriers is flagged ambiguous and booked as a stop.\n\n\u23f1\ufe0f Short-term pullback play \u2014 exits on target (win) or stop (loss), no time limit.\n\n\ud83d\udd2c Edge-validation (research only \u2014 does NOT affect selection):\n   sector_iv_rank 78.4 | skew_slope -7.92 | iv/hv 0.58\n   combo(rank\u226560 & slope\u2264\u22121.6): \u2705 pass | iv/hv\u22651.1: \u2014 no\n   stop width: \u22127% = 0.69x ATR (ATR 10.2%) | a 2\u00d7ATR stop would be \u221220.4%  \u26a0\ufe0f stop inside 1 daily range\n\n\ud83d\udcca Reported calls (since 4/20; paper/manual): AR \u2705 +7% | CRSP \u2705 +11% | SMMT \u2705 +10% | SYM \u274c -7% | VKTX \u2705 +11% | OSCR \u2705 +11% | RGTI \u274c -7% | NNE \u2705 +10% | MDB \u274c -7% | ADSK \u2705 +10% | RDDT \u2705 +10% | CLSK \u2705 +10% | TDOC \u274c -7% | INOD \u274c -7% | SEDG \u2705 +10% | LCID \u274c -7% | FLY \u2705 +10% | DNUT \u274c -7% | UUUU \u274c -7% | UAMY \u2705 +10% | STLA \u274c -8% | RH \u274c -7% | RH \u274c -8%\n12 of 23 winners (52% win) \u00b7 avg winner +10%\nPaper/manual reported calls; execution costs and actual fills are unverified.\n\nPaper record \u2014 worst / best move while each trade was open (daily bars; a range = exit-day order unknown):\nSMMT: worst -2.6%, best +14.2%\nOSCR: worst -3.6%, best +11.0% to +14.7%\nRGTI: worst -15.1% to -7.0%, best +0.0% to +4.0%\nNNE: worst -4.7%, best +10.0% to +14.4%\nMDB: worst -8.2% to -7.0%, best +6.3%\nADSK: worst -6.6%, best +10.0%\nCLSK: worst -4.9%, best +10.0%\nTDOC: worst -9.4% to -7.0%, best +3.2%\nINOD: worst -7.3% to -7.0%, best +8.1%\nSEDG: worst -4.2%, best +10.0% to +11.0%\nLCID: worst -7.2% to -7.0%, best +0.0%\nFLY: worst +0.0%, best +10.0% to +13.4%\nDNUT: worst -7.4% to -7.0%, best +1.6%\nUUUU: worst -7.0%, best +0.0% to +0.9%\nUAMY: worst -2.9%, best +10.0%\nSTLA: worst -8.0%, best +6.3%\nRH: worst -7.0%, best +2.9%\nRH: worst -7.6%, best +3.6%\nNot measured: AR, CRSP, SYM, VKTX, RDDT\n\n\u26a0\ufe0f Quantitative research only. NOT financial advice. NOT a recommendation. Do your own due diligence. Size per your risk. Past patterns \u2260 future results.\n\u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014\n\ud83d\udccb WATCH LIST \u2014 surfaced but NOT auto-traded (your call):\n(held back by the gate; flow can be right even when structure says wait \u2014 e.g. CAVA 6/8 +11%)\n  \u2022 VOD   skew -100, cushion -1.7x | spot below put wall\n      \ud83d\udd2c edge: rank 82.4 | slope -13.49 | iv/hv 3.24 \u2192 combo \u2705 | stop 3.0xATR",
+    "x": "\ud83c\udfaf Tier A Daily Signal \u2014 $QS\nGates (needs \u22651 qualifying leg and spot above the put wall):\n  \u2705 structural skew -37.5 (bar \u2264-7)\n  \u274c vol-adj cushion 0.5x (bar \u22653.0x)\n  \u2705 above put wall (+2.0%)\n  \u2705 chain noise 19.3 (noted, not a gate; above 20 = jumpy quotes)\n\nSkew setup \u2014 THE SIGNAL (Tier A gates passed):\n  \u2022 Reference spot $3.06 (-10.8% / 9 sessions)\n  \u2022 Skew change / 9 sessions -33.6 \u00b7 near_skew -14.1\n  \u2022 Put wall $3.0 \u2192 spot +2.0% above (cushion)\n  \u2022 Sector: Consumer Cyclical \u00b7 near-dte 4\n\nPaper entry: next regular-session open; price pending.\nTarget: +10% from that open; stop -7% (gaps may lose more).\nCompleted daily bars; dual touches are flagged ambiguous and booked as stops.\n\n\u23f1\ufe0f Short-term pullback \u2014 exits on target (win) or stop (loss), no time limit.\nBot auto-closes at T1 or stop.\n\n\ud83d\udd2c Edge-validation (research only \u2014 does NOT affect selection):\n  sector_iv_rank 78.4 | skew_slope -7.92 | iv/hv 0.58\n  combo(rank\u226560 & slope\u2264\u22121.6): PASS | iv/hv\u22651.1: no\n  stop width: \u22127% = 0.69x ATR  \u26a0\ufe0f inside 1 daily range\n\n\ud83d\udcca Reported calls (since 4/20; paper/manual): AR \u2705 +7% | CRSP \u2705 +11% | SMMT \u2705 +10% | SYM \u274c -7% | VKTX \u2705 +11% | OSCR \u2705 +11% | RGTI \u274c -7% | NNE \u2705 +10% | MDB \u274c -7% | ADSK \u2705 +10% | RDDT \u2705 +10% | CLSK \u2705 +10% | TDOC \u274c -7% | INOD \u274c -7% | SEDG \u2705 +10% | LCID \u274c -7% | FLY \u2705 +10% | DNUT \u274c -7% | UUUU \u274c -7% | UAMY \u2705 +10% | STLA \u274c -8% | RH \u274c -7% | RH \u274c -8%\n12 of 23 winners (52% win) \u00b7 avg winner +10%\nPaper/manual reported calls; execution costs and actual fills are unverified.\n\nPaper record \u2014 worst / best move while each trade was open (daily bars; a range = exit-day order unknown):\nSMMT: worst -2.6%, best +14.2%\nOSCR: worst -3.6%, best +11.0% to +14.7%\nRGTI: worst -15.1% to -7.0%, best +0.0% to +4.0%\nNNE: worst -4.7%, best +10.0% to +14.4%\nMDB: worst -8.2% to -7.0%, best +6.3%\nADSK: worst -6.6%, best +10.0%\nCLSK: worst -4.9%, best +10.0%\nTDOC: worst -9.4% to -7.0%, best +3.2%\nINOD: worst -7.3% to -7.0%, best +8.1%\nSEDG: worst -4.2%, best +10.0% to +11.0%\nLCID: worst -7.2% to -7.0%, best +0.0%\nFLY: worst +0.0%, best +10.0% to +13.4%\nDNUT: worst -7.4% to -7.0%, best +1.6%\nUUUU: worst -7.0%, best +0.0% to +0.9%\nUAMY: worst -2.9%, best +10.0%\nSTLA: worst -8.0%, best +6.3%\nRH: worst -7.0%, best +2.9%\nRH: worst -7.6%, best +3.6%\nNot measured: AR, CRSP, SYM, VKTX, RDDT\n\n\ud83d\udcca Live track record: https://docs.google.com/spreadsheets/d/1R-PafqOjeNbReaGuM5xv5YS3xf1EvwtichPQLUKwedA\n\n\u26a0\ufe0f Quant research only. NOT financial advice.",
+    "positions": [
+      {
+        "candidate": {
+          "ticker": "QS",
+          "scan_date": "2026-11-30",
+          "screen_version": "nine-session-v2",
+          "window_sessions": 9,
+          "sigma_time_basis": "trading_sessions",
+          "quote_asof": null,
+          "observed_at": "2026-11-30T21:41:59.280686+00:00",
+          "quote_source": "Yahoo cached last price; executable entry is next session open",
+          "spot_close": 3.06,
+          "spot_return_pct": -10.79,
+          "skew_change_5d": -33.59,
+          "near_skew": -14.06,
+          "skew": -37.5,
+          "atm_iv": 62.89,
+          "near_dte": 4,
+          "put_wall_strike": 3.0,
+          "put_wall_oi_change": -5283,
+          "sector": "Consumer Cyclical",
+          "industry": "Auto Parts",
+          "dte_earnings": 72,
+          "sector_iv_rank": 78.4,
+          "iv_hv_ratio": 0.58,
+          "filter": {
+            "score": null,
+            "conditions": {},
+            "raw": {},
+            "error": "no options-volume data"
+          },
+          "vetoes": {
+            "pass": true,
+            "status": "pass",
+            "reasons": [],
+            "details": {
+              "earnings": {
+                "pass": true,
+                "status": "pass",
+                "reason": "Earnings in 71 calendar days (buffer 14)",
+                "next_earnings": "2027-02-10"
+              },
+              "liquidity": {
+                "pass": true,
+                "status": "pass",
+                "reason": "Options OI 25519 (minimum 500)",
+                "total_oi": 25519
+              }
+            },
+            "expected_entry_session": "2026-12-01"
+          },
+          "legs": {
+            "cushion_pct": 2.0000000000000018,
+            "daily_move_pct": 3.96169761792505,
+            "vol_cushion": 0.5048340870213884,
+            "strong_skew": true,
+            "strong_cushion": false,
+            "tradeable": true,
+            "reason": "strong leg: skew -38"
+          },
+          "noise": {
+            "skew_std": 19.33980006790832,
+            "skew_range": 60.16,
+            "noisy": false,
+            "status": "pass",
+            "reason": "chain ok (skew std 19)"
+          },
+          "edge": {
+            "sector_iv_rank": 78.4,
+            "skew_slope": -7.92,
+            "iv_hv_ratio": 0.58,
+            "combo_pass": true,
+            "ivr_pass": false,
+            "atr_pct": 10.2,
+            "stop_atr": 0.69,
+            "tight_stop": true,
+            "atr2x_stop_pct": 20.4
+          }
+        },
+        "entry_policy": "next_regular_open",
+        "T1": 3.3660000000000005,
+        "T2": 3.3966000000000003,
+        "T3": 3.6719999999999997,
+        "STOP": 2.8457999999999997,
+        "params_version": "2.0.0"
+      }
+    ],
+    "featured": "QS"
+  }
+}
