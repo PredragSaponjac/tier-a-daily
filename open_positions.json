@@ -5,7 +5,7 @@
       "trade_id": "QS:2026-11-30",
       "signal_date": "2026-11-30",
       "entry_policy": "next_regular_open",
-      "status": "PENDING_ENTRY",
+      "status": "OPEN",
       "entry_reference_price": 3.06,
       "exit_pcts": {
         "tp1": 10.000000000000009,
@@ -13,16 +13,16 @@
         "tp3": 19.999999999999996,
         "stop": -7.000000000000018
       },
-      "entry_date": "2026-11-30",
-      "entry_price": 3.06,
-      "T1": 3.3660000000000005,
-      "T2": 3.3966000000000003,
-      "T3": 3.6719999999999997,
-      "STOP": 2.8457999999999997,
-      "MAE_pct": 0.0,
-      "MAE_date": null,
-      "MFE_pct": 0.0,
-      "MFE_date": null,
+      "entry_date": "2026-12-01",
+      "entry_price": 3.0999999046325684,
+      "T1": 3.4099998950958255,
+      "T2": 3.440999894142151,
+      "T3": 3.7199998855590817,
+      "STOP": 2.8829999113082883,
+      "MAE_pct": -0.6451606948963517,
+      "MAE_date": "2026-12-01",
+      "MFE_pct": 4.193552207748419,
+      "MFE_date": "2026-12-01",
       "filter_score": null,
       "z_ncp": null,
       "coi_pct": null,
@@ -43,7 +43,30 @@
         "x": "posted",
         "x_attempts": 1,
         "x_id": "2127777484674568271"
-      }
+      },
+      "original_entry_price": 3.0999999046325684,
+      "original_levels": {
+        "T1": 3.4099998950958255,
+        "T2": 3.440999894142151,
+        "T3": 3.7199998855590817,
+        "STOP": 2.8829999113082883
+      },
+      "entry_note": "announced open 3.1100 differs from official open 3.1000",
+      "split_factor": 1.0,
+      "quantity_factor": 1.0,
+      "corporate_actions": [],
+      "price_basis": "split_normalized_price_only",
+      "price_basis_asof": "2026-12-01T21:23:42.716666+00:00",
+      "excursion_bounds": {
+        "mae_pct_min": -0.6451606948963517,
+        "mae_pct_max": -0.6451606948963517,
+        "mfe_pct_min": 4.193552207748419,
+        "mfe_pct_max": 4.193552207748419,
+        "exact": true,
+        "method": "completed_daily_next_open_v1"
+      },
+      "execution_method": "completed_daily_next_open_v1",
+      "observations_asof": "2026-12-01T21:23:42.717425Z"
     }
   ]
 }
