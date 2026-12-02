@@ -19,8 +19,8 @@
       "T2": 3.440999894142151,
       "T3": 3.7199998855590817,
       "STOP": 2.8829999113082883,
-      "MAE_pct": -0.6451606948963517,
-      "MAE_date": "2026-12-01",
+      "MAE_pct": -1.1290273706075382,
+      "MAE_date": "2026-12-02",
       "MFE_pct": 4.193552207748419,
       "MFE_date": "2026-12-01",
       "filter_score": null,
@@ -56,17 +56,17 @@
       "quantity_factor": 1.0,
       "corporate_actions": [],
       "price_basis": "split_normalized_price_only",
-      "price_basis_asof": "2026-12-01T22:38:30.576363+00:00",
+      "price_basis_asof": "2026-12-02T21:23:56.792087+00:00",
       "excursion_bounds": {
-        "mae_pct_min": -0.6451606948963517,
-        "mae_pct_max": -0.6451606948963517,
+        "mae_pct_min": -1.1290273706075382,
+        "mae_pct_max": -1.1290273706075382,
         "mfe_pct_min": 4.193552207748419,
         "mfe_pct_max": 4.193552207748419,
         "exact": true,
         "method": "completed_daily_next_open_v1"
       },
       "execution_method": "completed_daily_next_open_v1",
-      "observations_asof": "2026-12-01T22:38:30.577882Z"
+      "observations_asof": "2026-12-02T21:23:56.794136Z"
     }
   ]
 }
