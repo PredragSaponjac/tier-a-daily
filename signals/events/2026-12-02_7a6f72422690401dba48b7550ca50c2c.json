@@ -1,0 +1,10 @@
+{
+  "run_id": "gh46972879340_1_719d62edfbd7467e97c328e42bd74a1e",
+  "scan_date": "2026-12-02",
+  "recorded_at": "2026-12-02T22:01:49.706144+00:00",
+  "delivery_update": {
+    "telegram": "inflight",
+    "telegram_attempts": 1,
+    "complete": false
+  }
+}
