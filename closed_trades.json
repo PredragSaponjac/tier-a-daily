@@ -1045,10 +1045,11 @@
     "uw_score": 0,
     "detected_at": "2026-12-03T21:21:06Z",
     "publication": {
-      "telegram": "pending",
+      "telegram": "inflight",
       "x": "pending",
-      "tg_attempts": 0,
-      "x_attempts": 0
+      "tg_attempts": 1,
+      "x_attempts": 0,
+      "telegram_attempted_at": "2026-12-03T21:21:08.691236Z"
     }
   }
 ]
