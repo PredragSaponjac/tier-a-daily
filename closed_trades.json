@@ -1046,12 +1046,13 @@
     "detected_at": "2026-12-03T21:21:06Z",
     "publication": {
       "telegram": "sent",
-      "x": "inflight",
+      "x": "posted",
       "tg_attempts": 1,
       "x_attempts": 1,
       "telegram_attempted_at": "2026-12-03T21:21:08.691236Z",
       "telegram_message_id": 2672,
-      "x_attempted_at": "2026-12-03T21:21:12.247401Z"
+      "x_attempted_at": "2026-12-03T21:21:12.247401Z",
+      "x_id": "2128600469467738141"
     }
   }
 ]
