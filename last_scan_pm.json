@@ -1,20 +1,20 @@
 {
   "scan": "PM",
-  "latest_scan_date": "2026-12-07",
-  "utc": "2026-12-07T21:42:10.774941+00:00",
-  "candidate_log_rows": 106707,
-  "skew_daily_rows": 106707,
-  "fixed_strike_vol_rows": 629920,
-  "db_bytes": 330571776,
+  "latest_scan_date": "2026-12-08",
+  "utc": "2026-12-08T21:57:56.510048+00:00",
+  "candidate_log_rows": 107365,
+  "skew_daily_rows": 107365,
+  "fixed_strike_vol_rows": 633792,
+  "db_bytes": 336969728,
   "db_generation": {
-    "name": "skewdb-20261207T214108Z-47920244197_1.db",
-    "sha256": "1c73101f5b50d119aa58cacef95174528e8502fc24e8ce62dcaa65cf9dbcfe5f",
-    "bytes": 330571776
+    "name": "skewdb-20261208T215649Z-48162602059_1.db",
+    "sha256": "5496b87643d536c2490ccb5cb125b86b7bc3bf07a70600c8f0116e5aea59a7cd",
+    "bytes": 336969728
   },
-  "decision_run_id": "gh47920244197_1_c120f49bc4ca46d19c49a872daf3bd9e",
+  "decision_run_id": "gh48162602059_1_8188f8300d1d451e98ae9238a774cf23",
   "decision_db_generation": {
-    "name": "skewdb-20261207T214108Z-47920244197_1.db",
-    "sha256": "1c73101f5b50d119aa58cacef95174528e8502fc24e8ce62dcaa65cf9dbcfe5f",
-    "bytes": 330571776
+    "name": "skewdb-20261208T215649Z-48162602059_1.db",
+    "sha256": "5496b87643d536c2490ccb5cb125b86b7bc3bf07a70600c8f0116e5aea59a7cd",
+    "bytes": 336969728
   }
 }
