@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "p_bar": 0.0017857142857142859,
   "n_tests": 28,
   "label_coverage": {
@@ -24,11 +24,11 @@
   "cluster_evidence": {
     "method": "Connected components joining same scan date, same ticker, or overlapping observed holding windows; resample whole components. Descriptive sensitivity interval only.",
     "n_paths": 17,
-    "n_resolved": 16,
-    "n_censored": 1,
+    "n_resolved": 17,
+    "n_censored": 0,
     "n_clusters": 4,
     "promotion_evidence": false,
-    "mean_resolved_pnl_pct": -1.735749625,
+    "mean_resolved_pnl_pct": -2.045411411764706,
     "n_resolved_clusters": 4,
     "interval_unavailable": "need 10 independent components; have 4"
   },
@@ -39,12 +39,12 @@
       "registered": "2026-07-28",
       "p_bar": 0.0017857142857142859,
       "n_at_risk": 17,
-      "n_censored": 1,
+      "n_censored": 0,
       "n_missing_feature": 0,
-      "n_pass": 11,
+      "n_pass": 12,
       "n_fail": 5,
       "verdict": "INSUFFICIENT",
-      "detail": "pass 11 / fail 5 labeled (need 10 each)"
+      "detail": "pass 12 / fail 5 labeled (need 10 each)"
     },
     {
       "id": "H2_combo_rank_slope",
@@ -52,12 +52,12 @@
       "registered": "2026-07-28",
       "p_bar": 0.0017857142857142859,
       "n_at_risk": 17,
-      "n_censored": 1,
+      "n_censored": 0,
       "n_missing_feature": 0,
       "n_pass": 5,
-      "n_fail": 11,
+      "n_fail": 12,
       "verdict": "INSUFFICIENT",
-      "detail": "pass 5 / fail 11 labeled (need 10 each)"
+      "detail": "pass 5 / fail 12 labeled (need 10 each)"
     },
     {
       "id": "H3_iv_hv_ratio",
@@ -65,12 +65,12 @@
       "registered": "2026-07-28",
       "p_bar": 0.0017857142857142859,
       "n_at_risk": 17,
-      "n_censored": 1,
+      "n_censored": 0,
       "n_missing_feature": 0,
       "n_pass": 7,
-      "n_fail": 9,
+      "n_fail": 10,
       "verdict": "INSUFFICIENT",
-      "detail": "pass 7 / fail 9 labeled (need 10 each)"
+      "detail": "pass 7 / fail 10 labeled (need 10 each)"
     },
     {
       "id": "H5_green_by_day3",
@@ -78,27 +78,27 @@
       "registered": "2026-08-17",
       "p_bar": 0.0017857142857142859,
       "n_at_risk": 7,
-      "n_censored": 1,
+      "n_censored": 0,
       "n_missing_feature": 0,
-      "n_pass": 5,
+      "n_pass": 6,
       "n_fail": 1,
       "verdict": "INSUFFICIENT",
-      "detail": "pass 5 / fail 1 labeled (need 10 each)"
+      "detail": "pass 6 / fail 1 labeled (need 10 each)"
     },
     {
       "id": "Q2_stop_minus5_shadow",
       "type": "exit_shadow",
       "registered": "2026-08-17",
       "p_bar": 0.0017857142857142859,
-      "n_pass": 16,
-      "n_fail": 16,
-      "effect_raw": 0.2006538475,
-      "p_raw": 0.001092092816906976,
+      "n_pass": 17,
+      "n_fail": 17,
+      "effect_raw": 0.2056574029411765,
+      "p_raw": 0.0006608884069239612,
       "halves_agree": true,
-      "detail": "R -0.047 vs live -0.248 (n=16) \u2014 exploratory IID statistic; automatic promotion disabled",
+      "detail": "R -0.087 vs live -0.292 (n=17) \u2014 exploratory IID statistic; automatic promotion disabled",
       "verdict": "DESCRIPTIVE",
-      "effect": 0.201,
-      "p": 0.0011,
+      "effect": 0.206,
+      "p": 0.0007,
       "nominal_iid_verdict": "READY FOR DECISION"
     },
     {
@@ -106,15 +106,15 @@
       "type": "exit_shadow",
       "registered": "2026-08-17",
       "p_bar": 0.0017857142857142859,
-      "n_pass": 16,
-      "n_fail": 16,
-      "effect_raw": 0.10510708312500003,
-      "p_raw": 0.0008884494972709903,
+      "n_pass": 17,
+      "n_fail": 17,
+      "effect_raw": 0.10732767470588238,
+      "p_raw": 0.0005297165365685603,
       "halves_agree": true,
-      "detail": "R -0.143 vs live -0.248 (n=16) \u2014 exploratory IID statistic; automatic promotion disabled",
+      "detail": "R -0.185 vs live -0.292 (n=17) \u2014 exploratory IID statistic; automatic promotion disabled",
       "verdict": "DESCRIPTIVE",
-      "effect": 0.105,
-      "p": 0.0009,
+      "effect": 0.107,
+      "p": 0.0005,
       "nominal_iid_verdict": "READY FOR DECISION"
     },
     {
@@ -122,14 +122,14 @@
       "type": "exit_shadow",
       "registered": "2026-08-17",
       "p_bar": 0.0017857142857142859,
-      "n_pass": 16,
-      "n_fail": 16,
-      "effect_raw": -0.08035714437500002,
+      "n_pass": 17,
+      "n_fail": 17,
+      "effect_raw": -0.0756302535294118,
       "p_raw": 0.23975006109347674,
       "halves_agree": false,
-      "detail": "R -0.328 vs live -0.248 (n=16) \u2014 exploratory IID statistic; automatic promotion disabled",
+      "detail": "R -0.368 vs live -0.292 (n=17) \u2014 exploratory IID statistic; automatic promotion disabled",
       "verdict": "DESCRIPTIVE",
-      "effect": -0.08,
+      "effect": -0.076,
       "p": 0.2398,
       "nominal_iid_verdict": "NULL"
     },
@@ -139,9 +139,9 @@
       "registered": "2026-08-17",
       "p_bar": 0.0017857142857142859,
       "n_pass": 5,
-      "n_fail": 4,
+      "n_fail": 5,
       "verdict": "INSUFFICIENT",
-      "detail": "picked 5 / skipped 4 resolved since archives began (need 10 each)"
+      "detail": "picked 5 / skipped 5 resolved since archives began (need 10 each)"
     },
     {
       "id": "Q7_breadth_gate",
@@ -149,12 +149,12 @@
       "registered": "2026-08-17",
       "p_bar": 0.0017857142857142859,
       "n_at_risk": 17,
-      "n_censored": 1,
+      "n_censored": 0,
       "n_missing_feature": 0,
       "n_pass": 3,
-      "n_fail": 13,
+      "n_fail": 14,
       "verdict": "INSUFFICIENT",
-      "detail": "pass 3 / fail 13 labeled (need 10 each)"
+      "detail": "pass 3 / fail 14 labeled (need 10 each)"
     },
     {
       "id": "Q8_atm_iv_speed",
@@ -173,12 +173,12 @@
       "registered": "2026-09-02",
       "p_bar": 0.0017857142857142859,
       "n_at_risk": 15,
-      "n_censored": 1,
+      "n_censored": 0,
       "n_missing_feature": 0,
-      "n_pass": 6,
+      "n_pass": 7,
       "n_fail": 8,
       "verdict": "INSUFFICIENT",
-      "detail": "pass 6 / fail 8 labeled (need 10 each)"
+      "detail": "pass 7 / fail 8 labeled (need 10 each)"
     },
     {
       "id": "S2_fast_t1_entry_fingerprint",
@@ -197,12 +197,12 @@
       "registered": "2026-09-02",
       "p_bar": 0.0017857142857142859,
       "n_at_risk": 17,
-      "n_censored": 1,
+      "n_censored": 0,
       "n_missing_feature": 0,
       "n_pass": 6,
-      "n_fail": 10,
+      "n_fail": 11,
       "verdict": "INSUFFICIENT",
-      "detail": "pass 6 / fail 10 labeled (need 10 each)"
+      "detail": "pass 6 / fail 11 labeled (need 10 each)"
     },
     {
       "id": "S5_call_wall_oi_d2",
@@ -210,26 +210,26 @@
       "registered": "2026-09-02",
       "p_bar": 0.0017857142857142859,
       "n_at_risk": 8,
-      "n_censored": 1,
+      "n_censored": 0,
       "n_missing_feature": 0,
-      "n_pass": 1,
+      "n_pass": 2,
       "n_fail": 6,
       "verdict": "INSUFFICIENT",
-      "detail": "pass 1 / fail 6 labeled (need 10 each)"
+      "detail": "pass 2 / fail 6 labeled (need 10 each)"
     },
     {
       "id": "S6_nevergreen_exit_d2",
       "type": "exit_shadow",
       "registered": "2026-09-26",
       "p_bar": 0.0017857142857142859,
-      "n_pass": 16,
-      "n_fail": 16,
-      "effect_raw": 0.023163729375000004,
+      "n_pass": 17,
+      "n_fail": 17,
+      "effect_raw": 0.021801157058823534,
       "p_raw": 0.15865525393145707,
       "halves_agree": false,
-      "detail": "R -0.225 vs live -0.248 (n=16) \u2014 exploratory IID statistic; automatic promotion disabled",
+      "detail": "R -0.270 vs live -0.292 (n=17) \u2014 exploratory IID statistic; automatic promotion disabled",
       "verdict": "DESCRIPTIVE",
-      "effect": 0.023,
+      "effect": 0.022,
       "p": 0.1587,
       "nominal_iid_verdict": "ACCUMULATING"
     },
@@ -238,15 +238,15 @@
       "type": "exit_shadow",
       "registered": "2026-09-26",
       "p_bar": 0.0017857142857142859,
-      "n_pass": 16,
-      "n_fail": 16,
-      "effect_raw": -0.08928571562500001,
-      "p_raw": 0.9873263406612659,
+      "n_pass": 17,
+      "n_fail": 17,
+      "effect_raw": 0.04201680529411765,
+      "p_raw": 0.8413447460685429,
       "halves_agree": false,
-      "detail": "R -0.337 vs live -0.248 (n=16) \u2014 exploratory IID statistic; automatic promotion disabled",
+      "detail": "R -0.250 vs live -0.292 (n=17) \u2014 exploratory IID statistic; automatic promotion disabled",
       "verdict": "DESCRIPTIVE",
-      "effect": -0.089,
-      "p": 0.9873,
+      "effect": 0.042,
+      "p": 0.8413,
       "nominal_iid_verdict": "NULL"
     }
   ]
