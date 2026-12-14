@@ -1767,12 +1767,12 @@
   "delivery": {
     "telegram": "sent",
     "positions": "tracked",
-    "x": "rejected",
+    "x": "inflight",
     "sheet": "pending",
     "complete": false,
     "telegram_attempts": 1,
     "telegram_id": 2695,
-    "x_attempts": 1,
+    "x_attempts": 2,
     "x_draft": "/home/runner/work/tier-a-daily/tier-a-daily/x_drafts/2026-12-14_FRMI.txt"
   },
   "outbox": {
