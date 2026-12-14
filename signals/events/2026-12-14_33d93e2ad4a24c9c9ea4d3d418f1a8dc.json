@@ -1,0 +1,11 @@
+{
+  "run_id": "gh49394578255_1_4b37863117e74009b1dd313438a04dbb",
+  "scan_date": "2026-12-14",
+  "recorded_at": "2026-12-14T23:23:50.208381+00:00",
+  "delivery_update": {
+    "x": "gave_up",
+    "x_attempts": 3,
+    "x_draft": "/home/runner/work/tier-a-daily/tier-a-daily/x_drafts/2026-12-14_FRMI.txt",
+    "complete": false
+  }
+}
