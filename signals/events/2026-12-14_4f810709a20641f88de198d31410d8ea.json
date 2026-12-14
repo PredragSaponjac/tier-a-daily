@@ -1,0 +1,10 @@
+{
+  "run_id": "gh49394578255_1_4b37863117e74009b1dd313438a04dbb",
+  "scan_date": "2026-12-14",
+  "recorded_at": "2026-12-14T23:23:48.723653+00:00",
+  "delivery_update": {
+    "x": "inflight",
+    "x_attempts": 3,
+    "complete": false
+  }
+}
