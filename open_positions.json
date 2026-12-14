@@ -1,3 +1,36 @@
 {
-  "positions": []
+  "positions": [
+    {
+      "ticker": "FRMI",
+      "trade_id": "FRMI:2026-12-14",
+      "signal_date": "2026-12-14",
+      "entry_policy": "next_regular_open",
+      "status": "PENDING_ENTRY",
+      "entry_reference_price": 2.02,
+      "exit_pcts": {
+        "tp1": 10.000000000000009,
+        "tp2": 11.00000000000001,
+        "tp3": 19.999999999999996,
+        "stop": -7.000000000000006
+      },
+      "entry_date": "2026-12-14",
+      "entry_price": 2.02,
+      "T1": 2.2220000000000004,
+      "T2": 2.2422000000000004,
+      "T3": 2.424,
+      "STOP": 1.8785999999999998,
+      "MAE_pct": 0.0,
+      "MAE_date": null,
+      "MFE_pct": 0.0,
+      "MFE_date": null,
+      "filter_score": null,
+      "z_ncp": null,
+      "coi_pct": null,
+      "poi_pct": null,
+      "dp_blocks_10d": null,
+      "dp_cumul_10d_M": null,
+      "parameters_version": "2.0.0",
+      "added_at": "2026-12-14T22:03:56.593243Z"
+    }
+  ]
 }
