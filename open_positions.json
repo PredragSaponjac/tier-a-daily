@@ -37,8 +37,9 @@
         "T1": 2.2047301292419434,
         "STOP": 1.8639991092681885,
         "source": "opening_print",
-        "telegram": "inflight",
-        "telegram_attempts": 1
+        "telegram": "sent",
+        "telegram_attempts": 1,
+        "telegram_message_id": 2699
       }
     }
   ]
