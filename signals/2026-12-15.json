@@ -1429,7 +1429,7 @@
   "delivery": {
     "telegram": "sent",
     "positions": "tracked",
-    "x": "inflight",
+    "x": "rejected",
     "sheet": "pending",
     "complete": false,
     "telegram_attempts": 1,
