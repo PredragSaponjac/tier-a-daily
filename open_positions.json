@@ -56,7 +56,7 @@
       "quantity_factor": 1.0,
       "corporate_actions": [],
       "price_basis": "split_normalized_price_only",
-      "price_basis_asof": "2026-12-15T21:20:38.733962+00:00",
+      "price_basis_asof": "2026-12-15T22:37:43.884092+00:00",
       "excursion_bounds": {
         "mae_pct_min": -1.7587922841038939,
         "mae_pct_max": -1.7587922841038939,
@@ -66,7 +66,7 @@
         "method": "completed_daily_next_open_v1"
       },
       "execution_method": "completed_daily_next_open_v1",
-      "observations_asof": "2026-12-15T21:20:38.735545Z"
+      "observations_asof": "2026-12-15T22:37:43.885511Z"
     },
     {
       "ticker": "PLUG",
