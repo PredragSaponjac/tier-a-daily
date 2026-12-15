@@ -1,0 +1,54 @@
+🎯 Tier A Daily Signal — $PLUG
+Gates (needs ≥1 qualifying leg and spot above the put wall):
+  ✅ structural skew -23.4 (bar ≤-7)
+  ❌ vol-adj cushion 16.2x (bar ≥3.0x)
+  ✅ above put wall (+102.0%)
+  ✅ chain noise 12.6 (noted, not a gate; above 20 = jumpy quotes)
+
+Skew setup — THE SIGNAL (Tier A gates passed):
+  • Reference spot $1.01 (-17.2% / 9 sessions)
+  • Skew change / 9 sessions -26.6 · near_skew -12.5
+  • Put wall $0.5 → spot +102.0% above (cushion)
+  • Sector: Industrials · near-dte 3
+
+Paper entry: next regular-session open; price pending.
+Target: +10% from that open; stop -7% (gaps may lose more).
+Completed daily bars; dual touches are flagged ambiguous and booked as stops.
+
+⏱️ Short-term pullback — exits on target (win) or stop (loss), no time limit.
+Bot auto-closes at T1 or stop.
+
+🔬 Edge-validation (research only — does NOT affect selection):
+  sector_iv_rank 75.4 | skew_slope -0.09 | iv/hv 1.29
+  combo(rank≥60 & slope≤−1.6): no | iv/hv≥1.1: PASS
+  stop width: −7% = 0.72x ATR  ⚠️ inside 1 daily range
+
+📊 Reported calls (since 4/20; paper/manual): AR ✅ +7% | CRSP ✅ +11% | SMMT ✅ +10% | SYM ❌ -7% | VKTX ✅ +11% | OSCR ✅ +11% | RGTI ❌ -7% | NNE ✅ +10% | MDB ❌ -7% | ADSK ✅ +10% | RDDT ✅ +10% | CLSK ✅ +10% | TDOC ❌ -7% | INOD ❌ -7% | SEDG ✅ +10% | LCID ❌ -7% | FLY ✅ +10% | DNUT ❌ -7% | UUUU ❌ -7% | UAMY ✅ +10% | STLA ❌ -8% | RH ❌ -7% | RH ❌ -8% | QS ✅ +10%
+13 of 24 winners (54% win) · avg winner +10%
+Paper/manual reported calls; execution costs and actual fills are unverified.
+
+Paper record — worst / best move while each trade was open (daily bars; a range = exit-day order unknown):
+SMMT: worst -2.6%, best +14.2%
+OSCR: worst -3.6%, best +11.0% to +14.7%
+RGTI: worst -15.1% to -7.0%, best +0.0% to +4.0%
+NNE: worst -4.7%, best +10.0% to +14.4%
+MDB: worst -8.2% to -7.0%, best +6.3%
+ADSK: worst -6.6%, best +10.0%
+CLSK: worst -4.9%, best +10.0%
+TDOC: worst -9.4% to -7.0%, best +3.2%
+INOD: worst -7.3% to -7.0%, best +8.1%
+SEDG: worst -4.2%, best +10.0% to +11.0%
+LCID: worst -7.2% to -7.0%, best +0.0%
+FLY: worst +0.0%, best +10.0% to +13.4%
+DNUT: worst -7.4% to -7.0%, best +1.6%
+UUUU: worst -7.0%, best +0.0% to +0.9%
+UAMY: worst -2.9%, best +10.0%
+STLA: worst -8.0%, best +6.3%
+RH: worst -7.0%, best +2.9%
+RH: worst -7.6%, best +3.6%
+QS: worst -1.1%, best +10.0%
+Not measured: AR, CRSP, SYM, VKTX, RDDT
+
+📊 Live track record: https://docs.google.com/spreadsheets/d/1R-PafqOjeNbReaGuM5xv5YS3xf1EvwtichPQLUKwedA
+
+⚠️ Quant research only. NOT financial advice.
