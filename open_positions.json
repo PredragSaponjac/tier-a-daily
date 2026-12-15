@@ -40,8 +40,8 @@
         "telegram": "sent",
         "telegram_attempts": 1,
         "telegram_message_id": 2699,
-        "x": "rejected",
-        "x_attempts": 1,
+        "x": "inflight",
+        "x_attempts": 2,
         "x_id": null
       }
     }
