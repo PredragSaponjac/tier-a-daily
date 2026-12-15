@@ -1429,12 +1429,12 @@
   "delivery": {
     "telegram": "sent",
     "positions": "tracked",
-    "x": "rejected",
+    "x": "inflight",
     "sheet": "pending",
     "complete": false,
     "telegram_attempts": 1,
     "telegram_id": 2700,
-    "x_attempts": 2,
+    "x_attempts": 3,
     "x_draft": "/home/runner/work/tier-a-daily/tier-a-daily/x_drafts/2026-12-15_PLUG.txt"
   },
   "outbox": {
