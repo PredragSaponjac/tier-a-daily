@@ -107,7 +107,9 @@
         "source": "opening_print",
         "telegram": "sent",
         "telegram_attempts": 1,
-        "telegram_message_id": 2704
+        "telegram_message_id": 2704,
+        "x": "inflight",
+        "x_attempts": 1
       }
     }
   ]
