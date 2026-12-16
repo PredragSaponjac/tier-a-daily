@@ -1,0 +1,41 @@
+📍 $FRMI — TARGET HIT ✅
+
+Entry $1.99 → Exit $2.19 (2026-12-15 → 2026-12-16)
+Result: +10.00%
+
+Adverse excursion: -3.0% to -1.8% (daily-bar bounds)
+Favorable excursion: +10.0% (daily-bar bounds)
+Exit-bar order cannot be recovered from daily OHLC.
+
+Price basis: split_normalized_price_only
+📊 Reported calls (since 4/20; paper/manual): AR ✅ +7% | CRSP ✅ +11% | SMMT ✅ +10% | SYM ❌ -7% | VKTX ✅ +11% | OSCR ✅ +11% | RGTI ❌ -7% | NNE ✅ +10% | MDB ❌ -7% | ADSK ✅ +10% | RDDT ✅ +10% | CLSK ✅ +10% | TDOC ❌ -7% | INOD ❌ -7% | SEDG ✅ +10% | LCID ❌ -7% | FLY ✅ +10% | DNUT ❌ -7% | UUUU ❌ -7% | UAMY ✅ +10% | STLA ❌ -8% | RH ❌ -7% | RH ❌ -8% | QS ✅ +10% | FRMI ✅ +10% | PLUG ❌ -7%
+14 of 26 winners (54% win) · avg winner +10%
+Paper/manual reported calls; execution costs and actual fills are unverified.
+
+Paper record — worst / best move while each trade was open (daily bars; a range = exit-day order unknown):
+SMMT: worst -2.6%, best +14.2%
+OSCR: worst -3.6%, best +11.0% to +14.7%
+RGTI: worst -15.1% to -7.0%, best +0.0% to +4.0%
+NNE: worst -4.7%, best +10.0% to +14.4%
+MDB: worst -8.2% to -7.0%, best +6.3%
+ADSK: worst -6.6%, best +10.0%
+CLSK: worst -4.9%, best +10.0%
+TDOC: worst -9.4% to -7.0%, best +3.2%
+INOD: worst -7.3% to -7.0%, best +8.1%
+SEDG: worst -4.2%, best +10.0% to +11.0%
+LCID: worst -7.2% to -7.0%, best +0.0%
+FLY: worst +0.0%, best +10.0% to +13.4%
+DNUT: worst -7.4% to -7.0%, best +1.6%
+UUUU: worst -7.0%, best +0.0% to +0.9%
+UAMY: worst -2.9%, best +10.0%
+STLA: worst -8.0%, best +6.3%
+RH: worst -7.0%, best +2.9%
+RH: worst -7.6%, best +3.6%
+QS: worst -1.1%, best +10.0%
+FRMI: worst -3.0% to -1.8%, best +10.0%
+PLUG: worst -7.0%, best +0.0%
+Not measured: AR, CRSP, SYM, VKTX, RDDT
+
+📊 Live track record: https://docs.google.com/spreadsheets/d/1R-PafqOjeNbReaGuM5xv5YS3xf1EvwtichPQLUKwedA
+
+⚠️ Quant research only. NOT financial advice.
