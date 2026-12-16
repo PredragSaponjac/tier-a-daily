@@ -98,7 +98,16 @@
       "dp_blocks_10d": null,
       "dp_cumul_10d_M": null,
       "parameters_version": "2.0.0",
-      "added_at": "2026-12-15T22:03:44.898101Z"
+      "added_at": "2026-12-15T22:03:44.898101Z",
+      "entry_announcement": {
+        "session": "2026-12-16",
+        "open": 1.0399999618530273,
+        "T1": 1.1439999580383302,
+        "STOP": 0.9671999645233154,
+        "source": "opening_print",
+        "telegram": "inflight",
+        "telegram_attempts": 1
+      }
     }
   ]
 }
