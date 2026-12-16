@@ -1116,12 +1116,12 @@
     "detected_at": "2026-12-16T21:17:24Z",
     "publication": {
       "telegram": "sent",
-      "x": "rejected",
+      "x": "inflight",
       "tg_attempts": 1,
-      "x_attempts": 1,
+      "x_attempts": 2,
       "telegram_attempted_at": "2026-12-16T21:17:27.817543Z",
       "telegram_message_id": 2705,
-      "x_attempted_at": "2026-12-16T21:17:30.949965Z",
+      "x_attempted_at": "2026-12-16T22:35:13.211138Z",
       "x_id": null,
       "x_draft": "x_drafts/2026-12-14_FRMI_CLOSE.txt"
     }
