@@ -1116,7 +1116,7 @@
     "detected_at": "2026-12-16T21:17:24Z",
     "publication": {
       "telegram": "sent",
-      "x": "inflight",
+      "x": "rejected",
       "tg_attempts": 1,
       "x_attempts": 2,
       "telegram_attempted_at": "2026-12-16T21:17:27.817543Z",
