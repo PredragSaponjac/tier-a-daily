@@ -1187,11 +1187,12 @@
     "detected_at": "2026-12-16T21:17:26Z",
     "publication": {
       "telegram": "sent",
-      "x": "pending",
+      "x": "inflight",
       "tg_attempts": 1,
-      "x_attempts": 0,
+      "x_attempts": 1,
       "telegram_attempted_at": "2026-12-16T21:17:33.729401Z",
-      "telegram_message_id": 2706
+      "telegram_message_id": 2706,
+      "x_attempted_at": "2026-12-16T21:17:37.064510Z"
     }
   }
 ]
