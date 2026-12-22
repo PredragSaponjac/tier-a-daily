@@ -1,0 +1,11 @@
+{
+  "run_id": "gh49649250554_1_13278e027f9c49c28a7974ddf6d69e7a",
+  "scan_date": "2026-12-15",
+  "recorded_at": "2026-12-22T05:23:57.577689+00:00",
+  "delivery_update": {
+    "x": "posted",
+    "x_id": "2135244297360339128",
+    "x_reconciliation": "Posted late 2026-12-22 with the owner's approval ('short now'), as a short version under 280 characters: X API credits had run out (HTTP 402 credits depleted, 2026-12-07 to 12-21) and X Premium has lapsed (HTTP 403 on posts over 280 characters). Receipt from the X API response; confirmed public via oEmbed. Text: x_drafts/2026-12-15_PLUG_LATE_SHORT.txt; the full original: x_drafts/2026-12-15_PLUG.txt.",
+    "complete": false
+  }
+}

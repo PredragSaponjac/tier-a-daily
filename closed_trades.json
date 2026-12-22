@@ -1069,9 +1069,10 @@
       "telegram": "sent",
       "telegram_attempts": 1,
       "telegram_message_id": 2699,
-      "x": "gave_up",
+      "x": "posted",
       "x_attempts": 3,
-      "x_id": null
+      "x_id": "2135244170667163833",
+      "x_reconciliation": "Posted late 2026-12-22 with the owner's approval ('short now'), as a short version under 280 characters: X API credits had run out (HTTP 402 credits depleted, 2026-12-07 to 12-21) and X Premium has lapsed (HTTP 403 on posts over 280 characters). Receipt from the X API response; confirmed public via oEmbed. Text: x_drafts/2026-12-15_FRMI_ENTRY_LATE_SHORT.txt; the full original: x_drafts/not drafted at the time; rebuilt from the booked entry."
     },
     "execution_method": "completed_daily_next_open_v1",
     "excursion_bounds": {
@@ -1116,14 +1117,15 @@
     "detected_at": "2026-12-16T21:17:24Z",
     "publication": {
       "telegram": "sent",
-      "x": "gave_up",
+      "x": "posted",
       "tg_attempts": 1,
       "x_attempts": 3,
       "telegram_attempted_at": "2026-12-16T21:17:27.817543Z",
       "telegram_message_id": 2705,
       "x_attempted_at": "2026-12-17T21:17:49.592000Z",
-      "x_id": null,
-      "x_draft": "x_drafts/2026-12-14_FRMI_CLOSE.txt"
+      "x_id": "2135244550784286836",
+      "x_draft": "x_drafts/2026-12-14_FRMI_CLOSE.txt",
+      "x_reconciliation": "Posted late 2026-12-22 with the owner's approval ('short now'), as a short version under 280 characters: X API credits had run out (HTTP 402 credits depleted, 2026-12-07 to 12-21) and X Premium has lapsed (HTTP 403 on posts over 280 characters). Receipt from the X API response; confirmed public via oEmbed. Text: x_drafts/2026-12-14_FRMI_CLOSE_LATE_SHORT.txt; the full original: x_drafts/2026-12-14_FRMI_CLOSE.txt."
     }
   },
   {
@@ -1140,9 +1142,10 @@
       "telegram": "sent",
       "telegram_attempts": 1,
       "telegram_message_id": 2704,
-      "x": "rejected",
+      "x": "posted",
       "x_attempts": 2,
-      "x_id": null
+      "x_id": "2135244424087052706",
+      "x_reconciliation": "Posted late 2026-12-22 with the owner's approval ('short now'), as a short version under 280 characters: X API credits had run out (HTTP 402 credits depleted, 2026-12-07 to 12-21) and X Premium has lapsed (HTTP 403 on posts over 280 characters). Receipt from the X API response; confirmed public via oEmbed. Text: x_drafts/2026-12-16_PLUG_ENTRY_LATE_SHORT.txt; the full original: x_drafts/not drafted at the time; rebuilt from the booked entry."
     },
     "execution_method": "completed_daily_next_open_v1",
     "excursion_bounds": {
@@ -1187,14 +1190,15 @@
     "detected_at": "2026-12-16T21:17:26Z",
     "publication": {
       "telegram": "sent",
-      "x": "gave_up",
+      "x": "posted",
       "tg_attempts": 1,
       "x_attempts": 3,
       "telegram_attempted_at": "2026-12-16T21:17:33.729401Z",
       "telegram_message_id": 2706,
       "x_attempted_at": "2026-12-17T21:17:52.341315Z",
-      "x_id": null,
-      "x_draft": "x_drafts/2026-12-15_PLUG_CLOSE.txt"
+      "x_id": "2135244677477446062",
+      "x_draft": "x_drafts/2026-12-15_PLUG_CLOSE.txt",
+      "x_reconciliation": "Posted late 2026-12-22 with the owner's approval ('short now'), as a short version under 280 characters: X API credits had run out (HTTP 402 credits depleted, 2026-12-07 to 12-21) and X Premium has lapsed (HTTP 403 on posts over 280 characters). Receipt from the X API response; confirmed public via oEmbed. Text: x_drafts/2026-12-15_PLUG_CLOSE_LATE_SHORT.txt; the full original: x_drafts/2026-12-15_PLUG_CLOSE.txt."
     }
   }
 ]
