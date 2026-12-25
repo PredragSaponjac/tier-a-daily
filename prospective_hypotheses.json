@@ -50,9 +50,9 @@
     }
   ],
   "status": {
-    "last_run": "2026-12-21",
+    "last_run": "2026-12-25",
     "database": "skew_history.db",
-    "new_prospective_rows_last_run": 5,
+    "new_prospective_rows_last_run": 0,
     "by_hypothesis": {
       "P1_put_wall_held_through_washout": {
         "prospective": {
