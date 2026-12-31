@@ -1,14 +1,14 @@
 {
   "scan": "AM",
-  "latest_scan_date": "2026-12-30",
-  "utc": "2026-12-30T16:18:42.045677+00:00",
-  "candidate_log_rows": 117237,
-  "skew_daily_rows": 117237,
-  "fixed_strike_vol_rows": 691947,
-  "db_bytes": 407146496,
+  "latest_scan_date": "2026-12-31",
+  "utc": "2026-12-31T16:12:46.436236+00:00",
+  "candidate_log_rows": 117893,
+  "skew_daily_rows": 117893,
+  "fixed_strike_vol_rows": 695777,
+  "db_bytes": 410910720,
   "db_generation": {
-    "name": "skewdb-20261230T161357Z-52781908165_1.db",
-    "sha256": "fe6c23f0ec57be70a5ca46628756c742b98463b5e11906f02be8e070d4f1fb66",
-    "bytes": 407146496
+    "name": "skewdb-20261231T161232Z-52991541541_1.db",
+    "sha256": "8607624b6ef5740c8afbe8195e73e2962f7b115c5c5df66a45b049a62e255a8a",
+    "bytes": 410910720
   }
 }
